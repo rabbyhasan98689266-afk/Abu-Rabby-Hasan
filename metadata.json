@@ -1,0 +1,6 @@
+{
+  "name": "Amore",
+  "description": "Romantic phone-storage photo album with live love animations and music playlist player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

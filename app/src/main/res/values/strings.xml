@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Amore</string>
+
+    <!-- Navigation -->
+    <string name="nav_album">Album</string>
+    <string name="nav_music">Music</string>
+    <string name="nav_live_love">Live Love</string>
+
+    <!-- Album Screen -->
+    <string name="album_default_title">Our Love Story</string>
+    <string name="album_default_subtitle">Captured moments saved privately on your phone</string>
+    <string name="album_add_photos">Add Photos</string>
+    <string name="album_live_slideshow">Live Slideshow</string>
+    <string name="album_memories_count">%1$d Memories</string>
+    <string name="album_songs_count">%1$d Love Songs</string>
+    <string name="album_storage_badge">Phone Storage</string>
+    <string name="album_empty_title">Your Love Album Awaits</string>
+    <string name="album_empty_body">Pick cherished photos directly from your phone gallery. Every memory stays safely on your device with live love animations and romantic music.</string>
+    <string name="album_pick_first_photo">Choose Photos from Phone</string>
+    <string name="album_edit_title_dialog">Customize Album Title</string>
+    <string name="album_title_hint">Album title (e.g. Forever Us)</string>
+    <string name="album_subtitle_hint">Romantic tagline</string>
+
+    <!-- Categories -->
+    <string name="cat_all">All</string>
+    <string name="cat_favorites">Favorites</string>
+    <string name="cat_moments">Moments</string>
+    <string name="cat_dates">Dates</string>
+    <string name="cat_trips">Trips</string>
+    <string name="cat_anniversary">Anniversary</string>
+
+    <!-- Memory Detail & Add Dialog -->
+    <string name="memory_note_hint">Write a love note for this photo...</string>
+    <string name="memory_title_hint">Memory title</string>
+    <string name="memory_save">Save Memory</string>
+    <string name="memory_delete">Remove</string>
+    <string name="memory_favorite_cd">Toggle favorite memory</string>
+    <string name="memory_close_cd">Close viewer</string>
+    <string name="memory_edit_cd">Edit love note</string>
+
+    <!-- Music Screen -->
+    <string name="music_now_playing">Now Playing</string>
+    <string name="music_playlist_title">Love Playlist</string>
+    <string name="music_add_from_phone">Add Your Music</string>
+    <string name="music_add_from_phone_sub">Pick MP3, M4A, WAV or any song from phone storage</string>
+    <string name="music_builtin_tag">Built-in Love Theme</string>
+    <string name="music_phone_tag">Phone Storage</string>
+    <string name="music_edit_song">Edit Song Details</string>
+    <string name="music_song_title_hint">Song title</string>
+    <string name="music_song_artist_hint">Artist name</string>
+    <string name="music_play_cd">Play</string>
+    <string name="music_pause_cd">Pause</string>
+    <string name="music_next_cd">Next track</string>
+    <string name="music_prev_cd">Previous track</string>
+    <string name="music_shuffle_cd">Toggle shuffle</string>
+    <string name="music_repeat_cd">Toggle repeat</string>
+    <string name="music_remove_cd">Remove song from playlist</string>
+
+    <!-- Live Love Stage -->
+    <string name="live_stage_title">Live Love Studio</string>
+    <string name="live_stage_subtitle">Tap anywhere to shower glowing hearts</string>
+    <string name="live_style_hearts">Floating Hearts</string>
+    <string name="live_style_petals">Crimson Petals</string>
+    <string name="live_style_bokeh">Rose Bokeh</string>
+    <string name="live_intensity_label">Animation Glow &amp; Density</string>
+    <string name="live_message_label">Live Love Banner</string>
+    <string name="live_start_slideshow">Start Album Slideshow</string>
+    <string name="live_tap_hint">Tap the heart stage for a burst of love</string>
+
+    <!-- Slideshow -->
+    <string name="slideshow_no_photos">Add at least one photo from your phone to start the Live Love Slideshow.</string>
+    <string name="slideshow_exit_cd">Exit slideshow</string>
+
+    <!-- Common -->
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_done">Done</string>
+</resources>
